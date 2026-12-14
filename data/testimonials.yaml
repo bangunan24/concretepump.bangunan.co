@@ -1,58 +1,59 @@
 testimonials:
   - avatar: /images/admin/avatar1.png
-    name: Budi
+    name: Hendra
     message: >-
       Saya menyewa concrete pump dari concretepump.bangunan.co untuk proyek
-      pengecoran rumah, dan hasilnya luar biasa. Proses dijalankan dengan baik,
-      tepat waktu, dan kualitasnya luar biasa.
+      pengecoran rumah, dan hasilnya hebat. Proses tertata rapi, tepat waktu,
+      dan kualitasnya mengagumkan.
     response: >-
       Terima kasih atas kepercayaannya! Kami senang dapat mendukung proyek
-      pengecoran rumah Anda dengan layanan terbaik.
+      pengecoran rumah Anda dengan kualitas prima.
     rating: 4
   - avatar: /images/admin/avatar2.png
-    name: Siti
+    name: Maya
     message: >-
-      Concretepump.bangunan.co sangat membantu dalam pembangunan ruko saya.
-      Layanan mereka profesional, dan hasil akhirnya tepat dengan yang saya
+      Concretepump.bangunan.co memudahkan dalam pembangunan ruko saya. Layanan
+      mereka kompeten, dan hasil akhirnya memenuhi ekspektasi dengan yang saya
       inginkan.
     response: >-
-      Kami sangat menghargai ulasan Anda. Senang mendengar bahwa Anda puas
-      dengan layanan kami dalam pengembangan ruko Anda.
+      Terima kasih atas kepercayaan Anda. Kami senang bisa membantu mewujudkan
+      ruko impian Anda. Semoga usaha Anda sukses.
     rating: 5
   - avatar: /images/admin/avatar3.png
-    name: Ali
+    name: Galih
     message: >-
-      Layanan concrete pump dari concretepump.bangunan.co mengesankan untuk
-      proyek cor kantor saya. Timnya cepat tanggap dan pekerjaannya presisi.
+      Concrete pump dari concretepump.bangunan.co memberikan solusi yang tepat
+      untuk kantor saya. Timnya sigap dan pekerjaannya bersih.
     response: >-
       Terima kasih! Kami berkomitmen untuk memberikan layanan terbaik bagi
-      setiap proyek, termasuk ruang kerja Anda.
+      setiap proyek, termasuk proyek Anda.
     rating: 4
   - avatar: /images/admin/avatar4.png
-    name: Gilang
+    name: Deni
     message: >-
       Saya gembira dengan layanan sewa concrete pump dari
       concretepump.bangunan.co. Prosesnya terkoordinasi dengan baik dan hasilnya
-      sangat memuaskan.
+      luar biasa.
     response: >-
       Kami sangat menghargai kepercayaan Anda. Terima kasih telah memilih
       concrete pump kami untuk proyek Anda! Sampai jumpa di proyek berikutnya.
     rating: 4
   - avatar: /images/admin/avatar5.png
-    name: Siti
+    name: Rina
     message: >-
-      Pelayanan concretepump.bangunan.co memudahkan untuk proyek cor lantai
-      kantor saya. Solusi yang diberikan efisien dan efektif.
+      Pelayanan concretepump.bangunan.co mempercepat untuk proyek cor lantai
+      kantor saya. Solusi yang diberikan akurat dan bermanfaat.
     response: >-
       Kami sangat menghargai ulasan Anda. Terima kasih telah memilih layanan
       kami! Semoga hasilnya selalu memuaskan.
     rating: 4
   - avatar: /images/admin/avatar6.png
-    name: Galih
+    name: Benny
     message: >-
-      Saya menyewa concrete pump untuk renovasi rumah, dan hasilnya menakjubkan.
-      Layanan yang diberikan concretepump.bangunan.co kompeten.
+      Concrete pump dari concretepump.bangunan.co sangat mendukung proyek
+      pengecoran rumah saya. Layanannya profesional dan terorganisir.
     response: >-
-      Kami senang mendengar bahwa Anda puas dengan layanan kami. Terima kasih
-      atas ulasannya!
+      Terima kasih telah memilih concrete pump kami untuk renovasi rumah Anda.
+      Kami senang layanan kami sesuai dengan harapan Anda. Kami siap mendukung
+      proyek lainnya.
     rating: 4
